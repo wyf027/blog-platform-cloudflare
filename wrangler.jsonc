@@ -14,7 +14,7 @@
     {
       "binding": "DB",
       "database_name": "blog-platform-db",
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "17ff3aa8-e2a1-4af1-88c4-4c6cf586a982",
       "migrations_dir": "migrations"
     }
   ]
